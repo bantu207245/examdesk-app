@@ -10,7 +10,8 @@ from google.genai import types
 
 # ==============================================================================
 # AAPKI GEMINI API KEY YAHAN PERMANENT SAVE HAI
-GEMINI_API_KEY = "GEMINI_API_KEY"
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
+
 # ==============================================================================
 
 try:
